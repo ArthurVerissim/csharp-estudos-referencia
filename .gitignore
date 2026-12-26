@@ -1,0 +1,21 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# Visual Studio / IDE cache
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.ncb
+*.rsuser
+
+# Logs e resultados de teste
+*.log
+TestResults/
+
+# OS / editores
+.DS_Store
+Thumbs.db
